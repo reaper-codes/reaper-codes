@@ -2,7 +2,7 @@
 - 👀 I’m interested in lifting weights and coding
 - 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ITS NOT POSSIBLE
+- 📫 How to reach me - realreaper.cv
 - 😄 Pronouns: HE/HIM
 - ⚡ Fun fact: i like to have eggs
 
